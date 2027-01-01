@@ -1,0 +1,105 @@
+/* Luxury Digital Banking Design Tokens — Family Budget 365 (કુટુંબ બજેટ) */
+
+:root {
+  /* Brand Palette */
+  --midnight-blue: #101C30;
+  --deep-navy: #20334B;
+  --champagne-gold: #C9A66B;
+  --champagne-gold-soft: #DFC391;
+  --emerald-green: #159C79;
+  --emerald-soft: #22B58E;
+  --pearl-white: #F6F5F1;
+  --expense-rose: #D65D72;
+  --soft-blue: #92B9F2;
+  --amber-warn: #D99B43;
+
+  /* Typography */
+  --font-gujarati: 'Noto Sans Gujarati', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-num: 'Plus Jakarta Sans', 'Noto Sans Gujarati', system-ui, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --nav-height: 70px;
+  --header-height: 64px;
+  --app-max-width: 560px;
+
+  /* Transitions */
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms var(--ease-luxury);
+  --transition-base: 260ms var(--ease-luxury);
+}
+
+/* Dark Theme (Default — Private Banking Midnight) */
+:root,
+[data-theme='dark'] {
+  --bg-page: #0B1424;
+  --bg-canvas: #101C30;
+  --bg-surface: #17263E;
+  --bg-surface-elevated: #20334B;
+  --bg-surface-soft: #132136;
+  --bg-nav: #0E1829; /* Strictly solid opaque — zero blur */
+  --bg-header: #101C30;
+  --bg-input: #0F1B2E;
+  --bg-chip: #1C2E47;
+  --bg-overlay: rgba(6, 12, 22, 0.78);
+
+  --text-primary: #F6F5F1;
+  --text-secondary: #B9C4D6;
+  --text-muted: #8495B0;
+  --text-inverse: #101C30;
+
+  --border-subtle: rgba(201, 166, 107, 0.14);
+  --border-strong: rgba(201, 166, 107, 0.32);
+  --border-neutral: rgba(146, 185, 242, 0.14);
+
+  --gold-bg: rgba(201, 166, 107, 0.14);
+  --emerald-bg: rgba(21, 156, 121, 0.15);
+  --rose-bg: rgba(214, 93, 114, 0.16);
+  --blue-bg: rgba(146, 185, 242, 0.14);
+  --amber-bg: rgba(217, 155, 67, 0.16);
+
+  --hero-gradient: linear-gradient(145deg, #1B2E4B 0%, #101C30 58%, #0C1626 100%);
+  --shadow-card: 0 10px 28px rgba(4, 9, 18, 0.34);
+  --shadow-soft: 0 4px 14px rgba(4, 9, 18, 0.24);
+  --shadow-gold: 0 8px 24px rgba(201, 166, 107, 0.2);
+}
+
+/* Light Theme (Pearl White Editorial Banking) */
+[data-theme='light'] {
+  --bg-page: #ECEAE3;
+  --bg-canvas: #F6F5F1;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #FAF9F6;
+  --bg-surface-soft: #F0EEE8;
+  --bg-nav: #FFFFFF; /* Strictly solid opaque — zero blur */
+  --bg-header: #F6F5F1;
+  --bg-input: #F5F4EF;
+  --bg-chip: #ECEAE3;
+  --bg-overlay: rgba(16, 28, 48, 0.56);
+
+  --text-primary: #101C30;
+  --text-secondary: #3C4F6B;
+  --text-muted: #65768F;
+  --text-inverse: #F6F5F1;
+
+  --border-subtle: rgba(16, 28, 48, 0.08);
+  --border-strong: rgba(201, 166, 107, 0.45);
+  --border-neutral: rgba(16, 28, 48, 0.12);
+
+  --gold-bg: rgba(201, 166, 107, 0.16);
+  --emerald-bg: rgba(21, 156, 121, 0.11);
+  --rose-bg: rgba(214, 93, 114, 0.11);
+  --blue-bg: rgba(74, 126, 204, 0.12);
+  --amber-bg: rgba(217, 155, 67, 0.14);
+
+  --hero-gradient: linear-gradient(145deg, #101C30 0%, #1C2E4A 65%, #20334B 100%);
+  --shadow-card: 0 10px 26px rgba(16, 28, 48, 0.07);
+  --shadow-soft: 0 3px 12px rgba(16, 28, 48, 0.05);
+  --shadow-gold: 0 8px 20px rgba(201, 166, 107, 0.24);
+}
