@@ -2,8 +2,10 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import { VitePWA } from 'vite-plugin-pwa';
 
+const base = process.env.VITE_BASE || './';
+
 export default defineConfig({
-  base: './',
+  base,
   plugins: [
     react(),
     VitePWA({
@@ -19,6 +21,7 @@ export default defineConfig({
         'icons/logo-header.png',
       ],
       manifest: {
+        id: base,
         name: 'કુટુંબ બજેટ - Family Budget 365',
         short_name: 'કુટુંબ બજેટ',
         description: '12 માસની આવક, ખર્ચ અને બચતનો સંપૂર્ણ હિસાબ',
@@ -28,8 +31,8 @@ export default defineConfig({
         background_color: '#101C30',
         display: 'standalone',
         orientation: 'portrait-primary',
-        start_url: './',
-        scope: './',
+        start_url: base,
+        scope: base,
         categories: ['finance', 'lifestyle', 'productivity'],
         icons: [
           {
@@ -60,7 +63,7 @@ export default defineConfig({
       },
       workbox: {
         cacheId: 'family-budget-365-v1',
-        globPatterns: ['**/*.{js,css,html,ico,png,svg,woff,woff2,ttf}'],
+        globPatterns: ['**/*.{js,css,html,ico,svg,woff,woff2,ttf}'],
         maximumFileSizeToCacheInBytes: 6 * 1024 * 1024,
         cleanupOutdatedCaches: true,
         navigateFallback: 'index.html',
